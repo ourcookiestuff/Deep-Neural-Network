@@ -12,7 +12,10 @@
       123
     ],
     "warmup_epochs": 0,
-    "depths": null,
+    "depths": [
+      3,
+      9
+    ],
     "out": "runs"
   },
   "train_loss": [
